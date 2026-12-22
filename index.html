@@ -20,7 +20,7 @@
 <link rel="stylesheet" href="css/app.css?v=11">
 <script>document.documentElement.classList.add('js');</script>
 <style>
-:root{--fx1:#C6E34D;--fx2:#111111;--fx3:#F1F1F1}
+:root{--fx1:#7A9A1A;--fx2:#111111;--fx3:#F1F1F1;--v12-onfx:#ffffff;--v12-g1:#b2c47a;--v12-g2:#d4dfb6;--v12-g3:#ecf1df}
 
 :root{--bg:#111111;--lime:#C6E34D;--light:#F1F1F1;--mut:#8A8A8A;--line:rgba(241,241,241,.16);--disp:'Unbounded',Arial,sans-serif;--body:'Golos Text',Arial,sans-serif;--mq-bg:#C6E34D;--mq-fg:#111111}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -129,9 +129,10 @@ h1 em{font-style:normal;color:var(--lime)}
 @media(max-width:640px){.wrap,.hdr-in{width:calc(100% - 32px)}.srvs{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr}.strip div{border-left:0;border-top:1px solid var(--line)}.strip div:first-child{border-top:0}.gal{grid-template-columns:1fr 1fr}.hero{padding-top:100px}}
 
 </style>
+ <link rel="stylesheet" href="css/fx12.css?v=12">
 <link rel="stylesheet" href="css/fx13.css?v=13">
 </head>
-<body>
+<body data-v12-decor="grid">
 <div id="prog" aria-hidden="true"></div>
 
 <header class="hdr" data-hdr>
@@ -145,6 +146,7 @@ h1 em{font-style:normal;color:var(--lime)}
 
 <main id="top">
 <section class="hero">
+<div class="v12-art" aria-hidden="true"><span class="v12-orb v12-orb--a"></span><span class="v12-orb v12-orb--b"></span><span class="v12-orb v12-orb--c"></span><span class="v12-ring"></span>NaNNaNNaN</div>
   <div class="wrap hg">
     <div data-boot>
       <span class="kn">Красноярск · ежедневно 08:00–23:00</span>
@@ -157,6 +159,8 @@ h1 em{font-style:normal;color:var(--lime)}
       <img src="img/pro-klining/hero-sm.webp" srcset="img/pro-klining/hero-sm.webp 800w, img/pro-klining/hero-lg.webp 1600w" sizes="(max-width:1040px) 100vw, 46vw" width="800" height="640" alt="Про Клининг — уборка помещения">
       <span class="hm-tag">5,0 · 1 оценка</span>
     </figure>
+    <figure class="v12-photo" aria-hidden="true"><img src="img/pro-klining/g02-sm.webp" alt="" loading="lazy" width="320" height="272"></figure>
+    <svg class="v12-stamp" viewBox="0 0 140 140" aria-hidden="true" focusable="false"><defs><path id="v12st-pro-klining" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><circle cx="70" cy="70" r="68" fill="var(--fx1)"/><circle cx="70" cy="70" r="45" fill="none" stroke="var(--v12-onfx)" stroke-opacity=".38" stroke-width="1.2"/><text><textPath href="#v12st-pro-klining" startOffset="0">ПРО КЛИНИНГ · КРАСНОЯРСК · 2ГИС 5,0 ·</textPath></text><path class="v12-stamp-star" d="M70 53c2.4 10.6 6.4 14.6 17 17-10.6 2.4-14.6 6.4-17 17-2.4-10.6-6.4-14.6-17-17 10.6-2.4 14.6-6.4 17-17Z"/></svg>
   </div>
   <div class="fx-mq" aria-hidden="true"><div class="fx-mq-track"><div class="fx-mq-g"><span>Клининг квартир</span><i>//</i><span>Промышленный клининг</span><i>//</i><span>Чистка ковров</span><i>//</i><span>Химчистка мебели</span><i>//</i><span>Ежедневно 08:00–23:00</span><i>//</i><span>5,0 на 2ГИС · 1 оценка</span><i>//</i><span>Клининг квартир</span><i>//</i><span>Промышленный клининг</span><i>//</i><span>Чистка ковров</span><i>//</i><span>Химчистка мебели</span><i>//</i><span>Ежедневно 08:00–23:00</span><i>//</i><span>5,0 на 2ГИС · 1 оценка</span><i>//</i></div><div class="fx-mq-g"><span>Клининг квартир</span><i>//</i><span>Промышленный клининг</span><i>//</i><span>Чистка ковров</span><i>//</i><span>Химчистка мебели</span><i>//</i><span>Ежедневно 08:00–23:00</span><i>//</i><span>5,0 на 2ГИС · 1 оценка</span><i>//</i><span>Клининг квартир</span><i>//</i><span>Промышленный клининг</span><i>//</i><span>Чистка ковров</span><i>//</i><span>Химчистка мебели</span><i>//</i><span>Ежедневно 08:00–23:00</span><i>//</i><span>5,0 на 2ГИС · 1 оценка</span><i>//</i></div></div></div>
   <div class="strip">
@@ -239,7 +243,11 @@ h1 em{font-style:normal;color:var(--lime)}
     <span>© <span data-year></span> «Про Клининг» — клининговая компания в Красноярске.</span>
     <span>Данные и отзывы — из карточки на <a href="https://2gis.ru/krasnoyarsk/firm/70000001115436734" target="_blank" rel="noopener">2ГИС</a>. Не является публичной офертой.</span>
   </div>
+
+<div class="v12-word" aria-hidden="true">Про клининг</div>
 </footer>
+
+<div class="v12-side" aria-hidden="true">Красноярск · клининг · 2ГИС 5,0</div>
 
 <div class="mbar" role="group" aria-label="Быстрая связь">
   <a href="tel:+79535990900">Позвонить</a>
@@ -249,5 +257,6 @@ h1 em{font-style:normal;color:var(--lime)}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Клининговая компания «Про Клининг»","url":"https://fitfuuxdev.github.io/pro-klining-krsk/","image":"https://fitfuuxdev.github.io/pro-klining-krsk/img/pro-klining/og.jpg","telephone":"+79535990900","address":{"@type":"PostalAddress","streetAddress":"","addressLocality":"Красноярск","postalCode":"","addressRegion":"Красноярский край","addressCountry":"RU"},"geo":{"@type":"GeoCoordinates","latitude":"56.0153","longitude":"92.8932"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5","reviewCount":"1","bestRating":"5"},"priceRange":"₽₽","openingHours":["пн–вс 08:00–23:00"],"sameAs":["https://wa.me/79535990900"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Про Клининг","item":"https://fitfuuxdev.github.io/pro-klining-krsk/"}]}</script>
 <script src="js/app.js?v=11" defer></script>
+<script src="js/fx12.js?v=12" defer></script>
 </body>
 </html>
